@@ -1,0 +1,157 @@
+ <!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pepsi Official Site</title>
+    <link rel="stylesheet" href="https://cloudflare.com">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="navbar">
+        <div class="logo">
+            <img src="./images/logo.png" alt="Pepsi Logo" width="60" height="60">
+        </div>
+        <nav>
+            <ul class="nav-links">
+                <li><a href="./index (1).html">Buy Pepsi</a></li>
+                <li><a href="#products">Products</a></li>
+                <li><a href="./Contactus.html">Contact Us</a></li>
+                <li><a href="./signup.html">SignUp</a></li>
+            </ul>
+        </nav>
+    </header>
+    <section class="hero">
+       <a href="#products"><button class="hero-button">View Products</button></a>
+    </section>
+    <section class="products-section" id="products">
+        <h1 class="section-title">OUR PRODUCTS</h1>
+
+        <div class="product-slider">
+            <button class="slider-btn slider-btn--prev" id="prev" aria-label="Previous products">❮</button>
+            <div class="slider-window">
+                <div class="slider-track" id="sliderTrack">
+                    <div class="product">
+                        <img src="./images/Pepsi image1 (1).png" alt="Pepsi Vanilla">
+                        <h2>PEPSI VANILLA</h2>
+                        <p>HOLIDAY DESSERT MEETS THE GREAT<br>TASTE OF PEPSI COLA</p>
+                        <button class="btn-primary">Find More</button>
+                    </div>
+
+                    <div class="product">
+                        <img src="./images/pepsi steel bottle2.png" alt="Pepsi Original">
+                        <h2>PEPSI</h2>
+                        <p>TIMELESS FLAVOUR REAL SUGAR</p>
+                        <button class="btn-primary">Find More</button>
+                    </div>
+
+                    <div class="product">
+                        <img src="./images/Pepesi image 3.png" alt="Diet Pepsi">
+                        <h2>DIET PEPSI</h2>
+                        <p>ALL THE HOLIDAY DESSERT, ZERO SUGAR</p>
+                        <button class="btn-primary">Find More</button>
+                    </div>
+
+                    <div class="product">
+                        <img src="./images/pepsi steel bottle.png" alt="Pepsi Zero Sugar">
+                        <h2>PEPSI ZERO SUGAR</h2>
+                        <p>ZERO CALORIES, FULL REFRESHMENT</p>
+                        <button class="btn-primary">Find More</button>
+                    </div>
+
+                    <div class="product">
+                        <img src="./images/pepsi steel bottle2.png" alt="Pepsi Wild Cherry">
+                        <h2>PEPSI WILD CHERRY</h2>
+                        <p>ZERO SUGAR ALL THE PEPSI TASTE</p>
+                        <button class="btn-primary">Find More</button>
+                    </div>
+                </div>
+            </div>
+
+            <button class="slider-btn slider-btn--next" id="next" aria-label="Next products">❯</button>
+        </div>
+    </section>
+    <section class="pulse-section" id="pulse">
+        <div class="pulse-ring">
+            <svg class="pulse-dots" viewBox="0 0 320 320" aria-hidden="true">
+                <defs>
+                    <pattern id="dotPattern" width="12" height="12" patternUnits="userSpaceOnUse">
+                        <circle cx="6" cy="6" r="2.8" fill="#063cff" />
+                    </pattern>
+                    <radialGradient id="haloFade" cx="50%" cy="50%" r="50%">
+                        <stop offset="28%" stop-color="black" />
+                        <stop offset="56%" stop-color="white" />
+                        <stop offset="100%" stop-color="black" />
+                    </radialGradient>
+                    <mask id="haloMask">
+                        <circle cx="160" cy="160" r="156" fill="url(#haloFade)" />
+                    </mask>
+                </defs>
+                <circle cx="160" cy="160" r="156" fill="url(#dotPattern)" mask="url(#haloMask)" />
+            </svg>
+
+            <img src="./images/logo.png" alt="Pepsi Logo">
+        </div>
+
+        <h2 class="pulse-title">
+            STAY ON THE
+            <span>PULSE</span>
+        </h2>
+    </section>
+    <footer class="pepsi-footer">
+        <div class="footer-top">
+            <div class="footer-brand">
+                <a href="#" class="logo-link" aria-label="Pepsi Home">
+                    <svg class="pepsi-logo" viewBox="0 0 100 100" xmlns="http://w3.org">
+                        <circle cx="50" cy="50" r="48" fill="#ffffff"/>
+                        <clipPath id="pepsi-globe">
+                            <circle cx="50" cy="50" r="44"/>
+                        </clipPath>
+                        <g clip-path="url(#pepsi-globe)">
+                            <rect width="100" height="100" fill="#ffffff"/>
+                            <path d="M0,0 H100 V36 C70,46 30,22 0,34 Z" fill="#e32934"/>
+                            <path d="M0,66 C30,54 70,78 100,64 V100 H0 Z" fill="#004b93"/>
+                            <text x="50" y="56" font-family="Arial Black, Impact, sans-serif" font-weight="900" font-size="22" fill="#000000" text-anchor="middle" letter-spacing="-0.5">PEPSI</text>
+                        </g>
+                    </svg>
+                </a>
+                <div class="social-row">
+                    <a href="#" aria-label="Threads"><i class="fa-brands fa-threads"></i></a>
+                    <a href="#" aria-label="TikTok"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#" aria-label="X"><i class="fa-brands fa-x-twitter"></i></a>
+                    <a href="#" aria-label="Facebook"><i class="fa-brands fa-facebook"></i></a>
+                    <a href="#" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#" aria-label="YouTube"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-links">
+                <ul class="link-column">
+                    <li><a href="#">CONTACT US</a></li>
+                    <li><a href="#">TERMS &amp; CONDITIONS</a></li>
+                    <li><a href="#">PRIVACY POLICY</a></li>
+                </ul>
+
+                <ul class="link-column">
+                    <li><a href="#">COPYRIGHT</a></li>
+                    <li><a href="#">PRODUCT FACTS</a></li>
+                    <li><a href="#">CAREERS</a></li>
+                </ul>
+
+                <ul class="link-column">
+                    <li><a href="#">SERVE PEPSI</a></li>
+                    <li><a href="#">ABOUT OUR ADS</a></li>
+                    <li><a href="#">FAQ</a></li>
+                </ul>
+            </div>
+
+        </div>
+        <div class="footer-bottom">
+            <p>2026 PepsiCo, Inc.</p>
+        </div>
+    </footer>
+
+    <script src="index.js"></script>
+</body>
+</html> 
+
+ 

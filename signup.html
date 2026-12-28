@@ -1,0 +1,156 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SignUp Form</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+
+        body {
+            background-image: url(./images/new\ pepsi\ logo\ banner\ 5.PNG);
+            background-size: cover;
+            background-position: center;
+            background-repeat: no-repeat;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+            font-family: Arial, Helvetica, sans-serif;
+        }
+
+        .form-wrapper {
+            width: 100%;
+            max-width: 500px;
+            border-radius: 10px;
+            overflow: hidden;
+            box-shadow: 0 8px 20px rgba(0, 0, 0, 0.35);
+        }
+
+        .container {
+            background-color: blue;
+            padding: 25px 20px;
+            text-align: center;
+        }
+
+        h2 {
+            color: white;
+            font-size: 24px;
+            font-family: Cambria, Cochin, Georgia, Times, 'Times New Roman', serif;
+        }
+
+        .box {
+            background-color: whitesmoke;
+            padding: 30px 25px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 15px;
+        }
+
+        input {
+            width: 100%;
+            max-width: 380px;
+            padding: 10px 14px;
+            border: 1px solid #333;
+            border-radius: 5px;
+            font-size: 15px;
+            outline: none;
+        }
+
+        input:focus {
+            border-color: blue;
+        }
+
+        .btn-group {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 12px;
+            width: 100%;
+            margin-top: 10px;
+        }
+
+        .btn-group a {
+            width: 100%;
+            max-width: 240px;
+            text-decoration: none;
+        }
+
+        button {
+            font-size: 15px;
+            background-color: blue;
+            color: white;
+            border-radius: 20px;
+            border: 1px solid black;
+            width: 100%;
+            max-width: 240px;
+            height: 38px;
+            cursor: pointer;
+            transition: background-color 0.2s ease;
+        }
+
+        button:hover {
+            background-color: rgb(2, 2, 44);
+        }
+
+        @media (max-width: 480px) {
+            body {
+                padding: 12px;
+            }
+
+            .container {
+                padding: 20px 15px;
+            }
+
+            h2 {
+                font-size: 20px;
+            }
+
+            .box {
+                padding: 22px 15px;
+                gap: 12px;
+            }
+
+            input {
+                font-size: 14px;
+                padding: 9px 12px;
+            }
+
+            button {
+                font-size: 14px;
+                height: 36px;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <div class="form-wrapper">
+        <div class="container">
+            <h2>Sign Up form</h2>
+        </div>
+
+        <div class="box">
+            <input id="firstname" type="text" placeholder="Enter Your First name">
+            <input id="lastname" type="text" placeholder="Enter Your Last name">
+            <input id="email" type="text" placeholder="Enter Your Email">
+            <input id="password" type="text" placeholder="Enter Your Password">
+            <input id="Address" type="text" placeholder="Enter Your Address">
+
+            <div class="btn-group">
+                <button id="btn">Sign Up for special offers</button>
+                <a href="./index (1).html"><button type="button">Log Out</button></a>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
